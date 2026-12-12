@@ -19,4 +19,8 @@ function quoteStay(boatLengthFeet, nights, options = {}) {
   };
 }
 
-module.exports = { quoteStay };
+function availableSlips(slips, boatLengthFeet) {
+  return slips.filter((slip) => slip.open && slip.maxLengthFeet >= boatLengthFeet);
+}
+
+module.exports = { quoteStay, availabileSlips };
