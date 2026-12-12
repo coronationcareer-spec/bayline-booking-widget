@@ -15,7 +15,7 @@ function quoteStay(boatLengthFeet, nights, options = {}) {
   return {
     marinaId: config.marinaId,
     currency: config.currency,
-    total: Math.floor(total * 100) / 100,
+    total: Math.round(total * 100) / 100,
   };
 }
 
