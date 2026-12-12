@@ -7,7 +7,7 @@ Quotes nightly slip prices for Bayline Marinas (Orange Beach and Dauphin Island,
 ```js
 const { quoteStay } = require('./src/widget');
 
-quoteStay(32, 3, { marinaId: 'perdido-bay-01' });
+quoteStay(32, 3, { locationId: 'perdido-bay-01' });
 ```
 
-Options: `marinaId`, `currency`, `nightlyRatePerFoot`.
+Options: `locationId`, `currency`, `nightlyRatePerFoot`.

@@ -1,7 +1,7 @@
 'use strict';
 
 const DEFAULTS = {
-  marinaId: 'perdido-bay-01',
+  location: 'perdido-bay-01',
   currency: 'USD',
   nightlyRatePerFoot: 2.75,
 };
@@ -13,7 +13,7 @@ function quoteStay(boatLengthFeet, nights, options = {}) {
   }
   const total = boatLengthFeet * nights * config.nightlyRatePerFoot;
   return {
-    marinaId: config.marinaId,
+    locationId: config.marinaId,
     currency: config.currency,
     total: Math.round(total * 100) / 100,
   };
